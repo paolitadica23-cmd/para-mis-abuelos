@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mis abuelos Blanca y Manolo 🌹</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --vino:#9c4a5a;
+    --rosa-viejo:#c98a94;
+    --dorado:#b8913f;
+    --texto:#4a3a36;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Cormorant Garamond',Georgia,serif;
+    color:var(--texto);
+    background:linear-gradient(165deg,#fbefe9 0%,#f8ece3 50%,#fdf7ec 100%);
+    min-height:100vh;overflow-x:hidden;
+  }
+
+  .flor{
+    position:fixed;top:-40px;pointer-events:none;z-index:0;
+    animation:caer linear forwards;
+  }
+  @keyframes caer{
+    0%{transform:translateY(0) rotate(0deg);opacity:0}
+    10%{opacity:.85}
+    100%{transform:translateY(110vh) rotate(200deg);opacity:0}
+  }
+
+  #intro{
+    position:fixed;inset:0;z-index:10;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:linear-gradient(165deg,#f6e1dc,#fcefe2);
+    transition:opacity 1s ease, visibility 1s;cursor:pointer;
+  }
+  #intro.oculto{opacity:0;visibility:hidden}
+  .sobre{
+    width:280px;height:180px;position:relative;
+    background:#ecd2c8;border-radius:6px;
+    box-shadow:0 15px 40px rgba(156,74,90,.3);
+    animation:latir 2s ease-in-out infinite;
+  }
+  .sobre::before{
+    content:"";position:absolute;top:0;left:0;
+    border-left:140px solid transparent;border-right:140px solid transparent;
+    border-top:100px solid #dfb6aa;
+  }
+  .sello{
+    position:absolute;top:72px;left:50%;transform:translateX(-50%);
+    width:56px;height:56px;border-radius:50%;
+    background:var(--vino);color:#fff;font-size:26px;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.18);
+  }
+  @keyframes latir{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  .intro-texto{
+    margin-top:30px;font-family:'Great Vibes',cursive;font-size:2.8rem;color:var(--vino);
+    text-align:center;padding:0 20px;line-height:1.2;
+  }
+  .intro-sub{font-size:1.1rem;margin-top:8px;letter-spacing:2px;opacity:.75}
+
+  main{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:60px 22px 60px}
+  section{
+    background:rgba(255,252,247,.92);
+    backdrop-filter:blur(4px);
+    border-radius:22px;padding:42px 32px;margin-bottom:34px;
+    box-shadow:0 10px 35px rgba(156,74,90,.13);
+    border:1px solid rgba(184,145,63,.3);
+    opacity:0;transform:translateY(30px);transition:all 1s ease;
+  }
+  section.visible{opacity:1;transform:translateY(0)}
+
+  h1{
+    font-family:'Great Vibes',cursive;font-weight:400;text-align:center;
+    font-size:clamp(2.8rem,8.5vw,4.4rem);color:var(--vino);line-height:1.15;
+  }
+  .sub-h1{text-align:center;font-size:1.35rem;font-style:italic;margin-top:10px;margin-bottom:0}
+  h2{
+    font-family:'Great Vibes',cursive;font-weight:400;
+    font-size:clamp(2.2rem,6vw,3rem);color:var(--rosa-viejo);margin-bottom:16px;text-align:center;
+  }
+  p{font-size:1.3rem;line-height:1.75;margin-bottom:16px}
+  .carta p{text-align:justify}
+  .saludo{font-family:'Great Vibes',cursive;font-size:2.2rem;color:var(--vino);margin-bottom:10px}
+  .destacado{font-weight:600;color:var(--vino)}
+  .adorno{color:var(--dorado);font-size:1.4rem;letter-spacing:10px;margin:10px 0;text-align:center}
+
+  .versiculo{font-style:italic;font-size:1.6rem;line-height:1.6;text-align:center}
+  .cita{margin-top:8px;font-weight:600;color:var(--dorado);letter-spacing:1px;font-size:1.1rem;text-align:center}
+  .nota-version{font-size:.85rem;opacity:.6;text-align:center;margin-bottom:14px}
+  .explica{text-align:center;font-size:1.2rem}
+
+  .gracias{list-style:none}
+  .gracias li{font-size:1.25rem;padding:10px 0;border-bottom:1px dashed rgba(184,145,63,.4);text-align:center}
+  .gracias li:last-child{border-bottom:none}
+
+  footer{position:relative;z-index:1;text-align:center;padding-bottom:50px}
+  .firma{font-family:'Great Vibes',cursive;font-size:2.6rem;color:var(--vino)}
+
+  @media (max-width:480px){
+    section{padding:34px 20px}
+    p{font-size:1.15rem}
+    .versiculo{font-size:1.35rem}
+  }
+</style>
+</head>
+<body>
+
+<div id="intro">
+  <div class="sobre"><div class="sello">🌹</div></div>
+  <div class="intro-texto">Para mi abuela Blanca<br>y mi abuelo Manolo</div>
+  <div class="intro-sub">toquen el sobre para abrir</div>
+</div>
+
+<main>
+
+  <section>
+    <h1>Mis abuelos, mis padres</h1>
+    <p class="sub-h1">Porque el amor que nos dieron no tiene medida</p>
+    <div class="adorno">✿ ✿ ✿</div>
+  </section>
+
+  <section class="carta">
+    <div class="saludo">Mis queridos abuelos:</div>
+    <p>
+      Hay personas que Dios pone en nuestra vida para cuidarnos, y ustedes
+      fueron esas personas para mí y para mi hermano. Desde que éramos pequeños
+      estuvieron ahí, sin descanso, dándonos su amor, su tiempo y su paciencia.
+    </p>
+    <p>
+      Ustedes no fueron solo mis abuelos: <span class="destacado">también fueron
+      mis padres.</span> Me criaron, me cuidaron cuando estaba enferma, me
+      enseñaron a ser buena persona y me dieron un hogar lleno de cariño.
+      Todo lo que soy hoy tiene sus huellas.
+    </p>
+    <p>
+      Sé que no siempre fue fácil. Sé que hubo días de cansancio y momentos en
+      que se sacrificaron por nosotros sin pedir nada a cambio. Hoy quiero que
+      sepan que lo vi, que lo valoro y que nunca lo voy a olvidar.
+    </p>
+    <p>
+      Le doy gracias a Dios por ustedes, y le pido que les dé salud, paz y
+      muchos años más a nuestro lado.
+    </p>
+  </section>
+
+  <section>
+    <h2>Gracias, abuelos</h2>
+    <ul class="gracias">
+      <li>🌹 Por cuidarnos a mi hermano y a mí desde pequeños</li>
+      <li>🌹 Por su amor sin condiciones</li>
+      <li>🌹 Por su paciencia infinita con nosotros</li>
+      <li>🌹 Por darnos un hogar y una familia</li>
+      <li>🌹 Por ser mis padres cuando más lo necesité</li>
+    </ul>
+  </section>
+
+  <section class="carta">
+    <h2>Para ti, abuela Blanca 🌸</h2>
+    <p>
+      Abuela, tus manos me cuidaron, tus brazos me consolaron y tu voz me
+      enseñó tantas cosas. Eres mi ejemplo de amor, de entrega y de fuerza.
+      Gracias por ser mi mamá también. Te amo con todo mi corazón.
+    </p>
+  </section>
+
+  <section class="carta">
+    <h2>Para ti, abuelo Manolo 🤍</h2>
+    <p>
+      Abuelo, gracias por cuidarnos, por protegernos y por trabajar tanto
+      para que no nos faltara nada. Fuiste para mí un papá, un apoyo y un
+      ejemplo. Gracias por tu amor y tu paciencia. Te amo muchísimo.
+    </p>
+  </section>
+
+  <section>
+    <p class="versiculo">
+      Corona de los viejos son los hijos de los hijos;
+      y la honra de los hijos, sus padres.
+    </p>
+    <div class="cita">Proverbios 17:6</div>
+    <div class="nota-version">Reina-Valera 1909</div>
+    <p class="explica" style="margin-bottom:0">
+      Ustedes son mi honra, mi orgullo y mi bendición.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Con todo mi amor y gratitud, hoy y siempre,</p>
+  <p style="margin-bottom:0">Su nieta,</p>
+  <div class="firma">Angie</div>
+</footer>
+
+<script>
+  const intro = document.getElementById('intro');
+  const secciones = document.querySelectorAll('section');
+  const obs = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); });
+  },{threshold:.15});
+  intro.addEventListener('click', ()=>{
+    intro.classList.add('oculto');
+    secciones.forEach(s=>obs.observe(s));
+  });
+
+  const flores = ['🌹','🌸','🤍','🌷','💗'];
+  function crearFlor(){
+    const el = document.createElement('div');
+    el.className = 'flor';
+    el.textContent = flores[Math.floor(Math.random()*flores.length)];
+    el.style.left = Math.random()*100 + 'vw';
+    el.style.fontSize = (14 + Math.random()*20) + 'px';
+    const dur = 8 + Math.random()*7;
+    el.style.animationDuration = dur + 's';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(), dur*1000);
+  }
+  setInterval(crearFlor, 650);
+</script>
+</body>
+</html>
